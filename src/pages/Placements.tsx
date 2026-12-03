@@ -1,4 +1,5 @@
 const placements = [
+  { name: "Goldman Sachs", logo: "/logos/logo-goldmansachs.svg" },
   { name: "RBC", logo: "/logos/logo-rbc.png" },
   { name: "TD", logo: "/logos/logo-td.png" },
   { name: "CIBC", logo: "/logos/logo-cibc.png" },
@@ -33,6 +34,16 @@ const placements = [
   { name: "Pender Ventures", logo: "/logos/logo-penderventures.png" },
 ];
 
+function Divider() {
+  return (
+    <div className="flex items-center gap-4" aria-hidden="true">
+      <div className="h-px flex-1 bg-gradient-to-r from-transparent via-[var(--color-primary)]/40 to-[var(--color-primary)]/70" />
+      <div className="w-2 h-2 rotate-45 bg-[var(--color-primary)]" />
+      <div className="h-px flex-1 bg-gradient-to-l from-transparent via-[var(--color-primary)]/40 to-[var(--color-primary)]/70" />
+    </div>
+  );
+}
+
 export default function Placements() {
   return (
     <div className="w-full flex flex-col items-center">
@@ -54,19 +65,25 @@ export default function Placements() {
             Internship &amp; Full-Time Opportunities
           </p>
 
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-8 max-w-5xl mx-auto">
-            {placements.map((placement) => (
-              <div
-                key={placement.name}
-                className="border-2 border-[var(--color-primary)]/20 p-8 flex items-center justify-center h-32"
-              >
-                <img
-                  src={placement.logo}
-                  alt={placement.name}
-                  className="max-h-14 max-w-full object-contain"
-                />
-              </div>
-            ))}
+          <div className="max-w-5xl mx-auto">
+            <Divider />
+
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-8 py-14">
+              {placements.map((placement) => (
+                <div
+                  key={placement.name}
+                  className="group px-4 py-6 flex items-center justify-center h-32"
+                >
+                  <img
+                    src={placement.logo}
+                    alt={placement.name}
+                    className="h-16 w-full max-w-[190px] object-contain transition-transform duration-300 group-hover:scale-105"
+                  />
+                </div>
+              ))}
+            </div>
+
+            <Divider />
           </div>
         </div>
       </div>

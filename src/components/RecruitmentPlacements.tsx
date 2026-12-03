@@ -1,6 +1,7 @@
 import { NavLink } from "react-router";
 
 const companies = [
+  { name: "Goldman Sachs", logo: "/logos/logo-goldmansachs.svg" },
   { name: "RBC", logo: "/logos/logo-rbc.png" },
   { name: "TD AM", logo: "/logos/logo-td.png" },
   { name: "Citi Bank", logo: "/logos/logo-citi.png" },
