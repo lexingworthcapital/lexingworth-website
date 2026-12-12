@@ -141,6 +141,13 @@ const pastPitches = [
       "Matthew Lebre",
     ],
   },
+  {
+    company: "Cisco Systems",
+    ticker: "NASDAQ: CSCO",
+    date: "Fall 2020",
+    cover: "/pitches/cisco.png",
+    team: ["Anthony Sebanc", "Alexander Kamenskiy", "Mackenzie Sesto"],
+  },
 ];
 
 export default function Fund() {
