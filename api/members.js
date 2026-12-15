@@ -18,28 +18,44 @@ const FOLDERS = ["pitches", "educationals"];
 const FILES_DIR = path.join(process.cwd(), "members-files");
 const onVercel = Boolean(process.env.VERCEL);
 
-async function listNames(folder) {
-  if (onVercel) {
-    const { blobs } = await list({ prefix: `${folder}/` });
-    return blobs.map((blob) => blob.pathname.slice(folder.length + 1));
+// Vercel's free plan allows 2,000 listings a month, so each running copy of this
+// function reuses its listing for a while. New PDFs can take that long to show.
+const LISTING_MS = 10 * 60 * 1000;
+let listing = { names: [], expires: 0 };
+
+async function listNames() {
+  if (!onVercel) {
+    const lists = await Promise.all(
+      FOLDERS.map(async (folder) => {
+        try {
+          const names = await readdir(path.join(FILES_DIR, folder));
+          return names.map((name) => `${folder}/${name}`);
+        } catch (error) {
+          if (error.code === "ENOENT") return [];
+          throw error;
+        }
+      })
+    );
+    return lists.flat();
   }
-  try {
-    return await readdir(path.join(FILES_DIR, folder));
-  } catch (error) {
-    if (error.code === "ENOENT") return [];
-    throw error;
+  if (listing.expires < Date.now()) {
+    const { blobs } = await list();
+    listing = {
+      names: blobs.map((blob) => blob.pathname),
+      expires: Date.now() + LISTING_MS,
+    };
   }
+  return listing.names;
 }
 
 async function listFiles() {
-  const lists = await Promise.all(
-    FOLDERS.map(async (folder) =>
-      (await listNames(folder))
-        .filter((name) => name.endsWith(".pdf"))
-        .map((name) => `${folder}/${name.slice(0, -4)}`)
+  return (await listNames())
+    .filter(
+      (name) =>
+        name.endsWith(".pdf") &&
+        FOLDERS.some((folder) => name.startsWith(`${folder}/`))
     )
-  );
-  return lists.flat();
+    .map((name) => name.slice(0, -4));
 }
 
 // Returns the file's contents as a Response body, or null if it doesn't exist.
