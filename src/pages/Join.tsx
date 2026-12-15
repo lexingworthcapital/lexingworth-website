@@ -52,6 +52,21 @@ export default function Join() {
               Apply Now
             </span>
           </a>
+          <a
+            href="/lexingworth-stock-analysis-winter-2027.pdf"
+            download
+            className="w-full border-2 border-[var(--color-primary)] p-8 flex flex-col items-center text-center gap-4 hover:bg-[var(--color-primary)] transition-colors duration-300 group"
+          >
+            <span className="text-xs font-semibold uppercase tracking-widest text-gray-500 group-hover:text-white/70">
+              Supplemental Application
+            </span>
+            <h3 className="text-xl font-semibold text-[var(--color-primary)] group-hover:text-white">
+              Winter 2027 Stock Analysis
+            </h3>
+            <span className="inline-block bg-black text-white group-hover:bg-white group-hover:text-[var(--color-primary)] px-6 py-2 text-sm font-medium transition-colors duration-300">
+              Download PDF
+            </span>
+          </a>
         </div>
 
         <p className="text-lg leading-relaxed text-gray-800 mt-12">
