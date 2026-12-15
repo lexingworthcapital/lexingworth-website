@@ -1,3 +1,5 @@
+import { pastPitches } from "../data/library";
+
 const coverageGroups = [
   {
     name: "Consumer & Retail",
@@ -33,120 +35,6 @@ const coverageGroups = [
     name: "Technology, Media & Telecom (TMT)",
     description:
       "Covering software, hardware, media, and telecommunications companies.",
-  },
-];
-
-// Past stock pitches, newest first. Cover images live in public/pitches/.
-const pastPitches = [
-  {
-    company: "Aritzia Inc.",
-    ticker: "TSX: ATX",
-    date: "November 16, 2026",
-    cover: "/pitches/aritzia.png",
-    team: [
-      "Vidhi Desai",
-      "Christian Mena Garcia",
-      "Hamza Yasin",
-      "Arshia Kaura",
-      "Matan Shikhman",
-      "Matthew Mitchell",
-    ],
-  },
-  {
-    company: "TransMedics Group",
-    ticker: "NASDAQ: TMDX",
-    date: "November 16, 2026",
-    cover: "/pitches/transmedics.png",
-    team: [
-      "Asher Ali Khan",
-      "Jed Rasiah",
-      "Mehakpreet Thind",
-      "Muhammad Khan",
-      "Omar Khan",
-      "Omer Yormazoglu",
-      "Yusuf Khan",
-    ],
-  },
-  {
-    company: "Aecon Group Ltd.",
-    ticker: "TSX: ARE",
-    date: "November 16, 2026",
-    cover: "/pitches/aecon.png",
-    team: [
-      "Daniel Levy",
-      "Fawaz Tehami",
-      "Isaiah Knox",
-      "Daniel Payne",
-      "Ian Sheppard",
-    ],
-  },
-  {
-    company: "Rambus Inc.",
-    ticker: "NASDAQ: RMBS",
-    date: "November 16, 2026",
-    cover: "/pitches/rambus.png",
-    team: [
-      "Adriano Bertolo",
-      "Aidan Suri",
-      "Nathan Brooks",
-      "Seth O'Brien",
-      "Daniel Franchi",
-      "Owen Alexander",
-      "Hamza Khokhawala",
-    ],
-  },
-  {
-    company: "Bird Construction",
-    ticker: "TSX: BDT",
-    date: "January 5, 2025",
-    cover: "/pitches/bird-construction.png",
-    team: [
-      "Alexandre Noolandi",
-      "Nabeel Mirza",
-      "Noah Patel",
-      "Veer Sarin",
-      "James Abraham",
-    ],
-  },
-  {
-    company: "PayPal",
-    ticker: "NASDAQ: PYPL",
-    date: "Fall 2020",
-    cover: "/pitches/paypal.png",
-    team: ["Esther Chen", "Mark Jawornicki", "Nikita Gaind", "Leon Tam"],
-  },
-  {
-    company: "Constellation Brands",
-    ticker: "NYSE: STZ",
-    date: "Fall 2020",
-    cover: "/pitches/constellation-brands.png",
-    team: ["Cristina Da Silva", "Kyle Perera", "Taki Wong", "Raveena Gil"],
-  },
-  {
-    company: "Brookfield Renewable Partners",
-    ticker: "TSX: BEP.UN",
-    date: "Fall 2020",
-    cover: "/pitches/brookfield-renewable.png",
-    team: ["Peter Zheng", "Robert Radovini"],
-  },
-  {
-    company: "Biogen",
-    ticker: "NASDAQ: BIIB",
-    date: "Fall 2020",
-    cover: "/pitches/biogen.png",
-    team: [
-      "Alexander Kamenskiy",
-      "Anthony Sebanc",
-      "Mackenzie Sesto",
-      "Matthew Lebre",
-    ],
-  },
-  {
-    company: "Cisco Systems",
-    ticker: "NASDAQ: CSCO",
-    date: "Fall 2020",
-    cover: "/pitches/cisco.png",
-    team: ["Anthony Sebanc", "Alexander Kamenskiy", "Mackenzie Sesto"],
   },
 ];
 

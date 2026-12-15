@@ -163,6 +163,19 @@ export default function PopUp() {
               colour="white"
             />
           </div>
+          <div
+            onClick={() => {
+              setClicked((prev) => !prev);
+            }}
+          >
+            <NavBarLink
+              page="/members"
+              text="Members"
+              widthPercent={90}
+              fontSize={40}
+              colour="white"
+            />
+          </div>
         </div>
 
         {/* Footer accent */}

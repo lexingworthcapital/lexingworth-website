@@ -29,11 +29,11 @@ export default function Navbar() {
         {clientWidth < 1100 ? (
           <PopUp />
         ) : (
-          <div className="w-[560px] mr-6 flex items-center justify-between">
+          <div className="w-[650px] mr-6 flex items-center justify-between">
             <NavBarLink
               page="/home"
               text="Home"
-              widthPercent={13}
+              widthPercent={12}
               fontSize={14}
               alignment="center"
               colour="white"
@@ -47,7 +47,7 @@ export default function Navbar() {
             <NavBarLink
               page="/about"
               text="About"
-              widthPercent={13}
+              widthPercent={12}
               fontSize={14}
               alignment="center"
               colour="white"
@@ -60,7 +60,7 @@ export default function Navbar() {
             <NavBarLink
               page="/team"
               text="Team"
-              widthPercent={13}
+              widthPercent={12}
               fontSize={14}
               alignment="center"
               colour="white"
@@ -73,7 +73,7 @@ export default function Navbar() {
             <NavBarLink
               page="/fund"
               text="Fund"
-              widthPercent={13}
+              widthPercent={12}
               fontSize={14}
               alignment="center"
               colour="white"
@@ -85,7 +85,7 @@ export default function Navbar() {
             <NavBarLink
               page="/placements"
               text="Placements"
-              widthPercent={13}
+              widthPercent={12}
               fontSize={14}
               alignment="center"
               colour="white"
@@ -93,7 +93,7 @@ export default function Navbar() {
             <NavBarLink
               page="/events"
               text="Events"
-              widthPercent={13}
+              widthPercent={12}
               fontSize={14}
               alignment="center"
               colour="white"
@@ -105,7 +105,15 @@ export default function Navbar() {
             <NavBarLink
               page="/join"
               text="Join"
-              widthPercent={13}
+              widthPercent={12}
+              fontSize={14}
+              alignment="center"
+              colour="white"
+            />
+            <NavBarLink
+              page="/members"
+              text="Members"
+              widthPercent={12}
               fontSize={14}
               alignment="center"
               colour="white"

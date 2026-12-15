@@ -14,6 +14,7 @@ import Events from "./pages/Events";
 import Fund from "./pages/Fund";
 import Placements from "./pages/Placements";
 import Join from "./pages/Join";
+import Members from "./pages/Members";
 
 export default function App() {
   const router = createBrowserRouter(
@@ -27,6 +28,7 @@ export default function App() {
         <Route path="/fund" element={<Fund />} />
         <Route path="/placements" element={<Placements />} />
         <Route path="/join" element={<Join />} />
+        <Route path="/members" element={<Members />} />
         <Route path="*" element={<PageNotFound />} />
       </Route>
     )

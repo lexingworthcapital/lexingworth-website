@@ -1,3 +1,5 @@
+import { educationals } from "../data/library";
+
 const events = [
   {
     image: "/fall-hiring-post.png",
@@ -16,21 +18,6 @@ const events = [
     title: "2026–2027 Recruitment Package Released",
     description:
       "Our full recruitment package for the 2026–2027 cycle is now live, covering everything you need to know about applying. View the full package via the link in our bio.",
-  },
-];
-
-const educationals = [
-  {
-    image: "/educationals/dcf-cover.png",
-    title: "Valuation 101: Discounted Cash Flow",
-    description:
-      "A first-principles walkthrough of intrinsic valuation on the Lexingworth Model, from projecting free cash flow to calibrating the discount rate and deriving fair value the way our analysts do on live coverage names.",
-  },
-  {
-    image: "/educationals/comps-precedent-cover.png",
-    title: "Valuation 101: Comps & Precedent Transactions",
-    description:
-      "A disciplined approach to relative valuation on the Lexingworth Model, from screening the right peer set and precedent deals to benchmarking multiples the way top desks do.",
   },
 ];
 

@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Members-only PDFs: this repo is public, so these must never be committed
+members-files
