@@ -5,6 +5,15 @@
 // `membersOnly` pitches show in the members portal but not on the Fund page.
 export const allPitches = [
   {
+    company: "Yum! Brands",
+    ticker: "NYSE: YUM",
+    date: "December 15, 2026",
+    cover: "/pitches/yum-brands.png",
+    pdf: "pitches/yum-brands",
+    membersOnly: true,
+    team: ["Noah Patel", "Daniel Levy", "Ian Sheppard", "Daniel Payne"],
+  },
+  {
     company: "Aritzia Inc.",
     ticker: "TSX: ATX",
     date: "November 16, 2026",
