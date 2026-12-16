@@ -1,17 +1,31 @@
+import { Link } from "react-router";
 import { educationals } from "../data/library";
 
-const events = [
+const events: {
+  image: string;
+  title: string;
+  description: string;
+  link?: { to: string; text: string };
+}[] = [
   {
-    image: "/fall-hiring-post.png",
-    title: "Fall Hiring — Investment Team",
+    image: "/winter-hiring-post.png",
+    title: "Winter Hiring — Investment Team",
     description:
-      "Applications for our Investment Team closed September 20th, with interviews running September 26th–29th and offers going out September 30th. Thank you to everyone who applied.",
+      "Applications for our Investment Team close January 3rd, with interviews running January 8th–10th and offers going out January 11th.",
+    link: { to: "/join", text: "Apply now" },
   },
   {
-    image: "/ig-2.png",
-    title: "Summer Recruitment Info Session",
+    image: "/stock-competition-post.png",
+    title: "Stock Competition — Fall 2026",
     description:
-      "Join us Tuesday, July 7th at 7:30 PM EST over Zoom to learn more about our summer recruitment process. Register through the link in our bio.",
+      "Our Fall 2026 stock competition covered four sectors: Healthcare, Industrials, Consumer & Retail, and TMT.",
+  },
+  {
+    image: "/partnerships-post.png",
+    title: "2026–2027 Partnerships and Affiliates",
+    description:
+      "Our partnerships and affiliates for the 2026–2027 year have been announced.",
+    link: { to: "/about#partnerships", text: "View our partners" },
   },
   {
     image: "/ig-3.png",
@@ -59,6 +73,14 @@ export default function Events() {
                 <p className="text-gray-700 leading-relaxed">
                   {event.description}
                 </p>
+                {event.link && (
+                  <Link
+                    to={event.link.to}
+                    className="inline-block mt-4 font-medium text-[var(--color-primary)] underline underline-offset-4"
+                  >
+                    {event.link.text}
+                  </Link>
+                )}
               </div>
             </div>
           ))}

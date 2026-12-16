@@ -1,4 +1,7 @@
 const posts = [
+  "/winter-hiring-post.png",
+  "/stock-competition-post.png",
+  "/partnerships-post.png",
   "/fall-hiring-post.png",
   "/marketing-post.jpg",
   "/team.png",
