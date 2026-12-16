@@ -5,7 +5,7 @@
 // `membersOnly` pitches show in the members portal but not on the Fund page.
 export const allPitches = [
   {
-    company: "Yum! Brands",
+    company: "Yum! Brands (Sauder Capital Markets Challenge)",
     ticker: "NYSE: YUM",
     date: "December 15, 2026",
     cover: "/pitches/yum-brands.png",
