@@ -4,6 +4,7 @@ import { Fragment, useState } from "react";
 export interface CalendarEvent {
   date: string;
   endDate?: string;
+  tentative?: boolean;
   title: string;
   time?: string;
   location?: string;
@@ -270,6 +271,11 @@ export default function MembersCalendar({
                   <p className="sm:w-40 shrink-0 font-semibold text-[var(--color-primary)]">
                     {formatDay(event.date)}
                     {event.endDate && ` to ${formatDay(event.endDate)}`}
+                    {event.tentative && (
+                      <span className="block font-normal text-gray-600">
+                        Tentative
+                      </span>
+                    )}
                   </p>
                   <div>
                     <p className="font-medium">{event.title}</p>
