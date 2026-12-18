@@ -20,6 +20,40 @@ export default function Join() {
           recruitment guide first to get a head start on the process.
         </p>
 
+        <section
+          aria-labelledby="info-session"
+          className="w-full border-2 border-[var(--color-primary)] mb-16 text-left"
+        >
+          <div className="p-8 flex flex-col gap-4">
+            <span className="text-xs font-semibold uppercase tracking-widest text-gray-500">
+              Winter Recruitment
+            </span>
+            <h2
+              id="info-session"
+              className="text-3xl font-bold text-[var(--color-primary)]"
+            >
+              Info Session
+            </h2>
+            <p className="font-semibold text-gray-800">
+              December 23, 2026 · 7:00 PM EST · Online
+            </p>
+            <p className="leading-relaxed text-gray-800">
+              Hear from our executive team and portfolio managers about the
+              club, winter recruitment and what to expect throughout the
+              process, followed by a Q&amp;A. Register with your contact info
+              and we'll email you the meeting link within 48 hours.
+            </p>
+            <a
+              href="https://forms.gle/HTJssJJsM4tfQopZ7"
+              target="_blank"
+              rel="noreferrer"
+              className="self-start bg-black text-white px-6 py-3 font-medium hover:bg-[var(--color-primary)] transition-colors duration-300"
+            >
+              Register
+            </a>
+          </div>
+        </section>
+
         <div className="w-full max-w-sm flex flex-col gap-8">
           <a
             href="/lexingworth-recruitment-package-2026-2027.pdf"

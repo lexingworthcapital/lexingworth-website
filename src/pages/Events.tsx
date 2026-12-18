@@ -8,6 +8,13 @@ const events: {
   link?: { to: string; text: string };
 }[] = [
   {
+    image: "/info-session-post.png",
+    title: "Winter Applications Info Session",
+    description:
+      "Join our executive team and portfolio managers online on December 23rd at 7:00 PM EST for an introduction to the club, an overview of winter recruitment and what to expect throughout the process, followed by a Q&A.",
+    link: { to: "/join", text: "Register now" },
+  },
+  {
     image: "/winter-hiring-post.png",
     title: "Winter Hiring — Investment Team",
     description:
